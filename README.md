@@ -1,16 +1,25 @@
-# calculator_ui_and_logic
+# 📱calculator-App
 
-A new Flutter project.
+It allows users to perform basic arithmetic operations (+, −, ×, ÷, %) with a clean and responsive user interface
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+  Perform basic arithmetic operations
 
-A few resources to get you started if this is your first Flutter project:
+  Real-time calculation updates
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+  Clean, modern UI design
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+  Custom reusable button widget
+
+  Uses function_tree package to evaluate expressions
+
+## 🧠 App Overview
+  The app uses ValueNotifier and ListenableBuilder for reactive UI updates.
+  Each button press triggers _calFun() which updates the user input and calculates results dynamically.
+
+## 🎥 preview video
+
+
+https://github.com/user-attachments/assets/b5131f3d-3fbf-4894-afe4-ab03318f48c2
+
